@@ -1,0 +1,6 @@
+Class,Precision,Recall,F1_score,Test_support
+Vegetation,0.69,0.62,0.65,60
+Water,0.70,0.83,0.76,60
+Built-up,0.60,0.67,0.63,60
+Agriculture,0.51,0.52,0.51,60
+Bare Land,0.62,0.48,0.54,60
