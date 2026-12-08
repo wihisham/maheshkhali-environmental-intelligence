@@ -91,10 +91,10 @@ elif page == "Environmental Change":
 elif page == "Maps":
     st.header("Research Maps and Figures")
     map_assets = [
-        ("Maheshkhali_LandCover_Map_2025.webp", "Land-cover classification — 2025"),
-        ("Maheshkhali_Environmental_Change_Map_2021_2025.webp", "Land-cover comparison and change — 2021 to 2025"),
-        ("LandCover_Area_Comparison_2025.webp", "Land-cover area distribution — 2025"),
-        ("LandCover_Composition_2025.webp", "Land-cover composition — 2025"),
+        ("Maheshkhali_Environmental_Change_Map_2021_2025.png", "Environmental change map — 2021 to 2025"),
+        ("LandCover_Comparison_2021_2025.png", "Land-cover comparison — 2021 to 2025"),
+        ("LandCover_Net_Change_2021_2025.png", "Land-cover net change — 2021 to 2025"),
+        ("LandCover_Transition_Heatmap_2021_2025.png", "Land-cover transition matrix — 2021 to 2025"),
     ]
     found = False
     for filename, title in map_assets:
