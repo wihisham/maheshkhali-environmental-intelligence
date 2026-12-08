@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local secrets and Earth Engine credentials
+.env
+.env.*
+!.env.example
+*service-account*.json
+credentials.json
+token
+token.json
+
+# Large generated geospatial data and local model artifacts
+*.tif
+*.tiff
+*.pkl
+*.joblib
