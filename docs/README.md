@@ -4,10 +4,9 @@ This directory contains the formal research manuscript and implementation docume
 
 ## Documents
 
-- [Technical Documentation](TECHNICAL_DOCUMENTATION.md): system architecture, data sources, processing workflow, model configuration, outputs, reproducibility and limitations.
-- [Final Research Report (PDF)](research_report.pdf): academic manuscript covering the research question, study area, methodology, evaluation, results, discussion and references.
-
-The PDF manuscript is maintained as a release artifact. The source and technical notes are available in this repository.
+- [Final Research Report (PDF)](Maheshkhali_Environmental_Intelligence_Research_Report_Final.pdf): academic manuscript covering the research question, study area, methodology, model evaluation, results, discussion, limitations and references.
+- [Technical Documentation (PDF)](Maheshkhali_Environmental_Intelligence_Technical_Documentation.pdf): concise implementation and reproducibility guide.
+- [Technical Documentation (Markdown)](TECHNICAL_DOCUMENTATION.md): searchable source version covering architecture, data, processing, model configuration, outputs, reproducibility and limitations.
 
 ## Research integrity note
 
