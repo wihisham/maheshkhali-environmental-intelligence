@@ -130,6 +130,9 @@ elif page == "Methodology":
 
 elif page == "About":
     st.header("About the Study")
+    author_image = ASSETS / "IMG-20261201-WA0199~4.jpg"
+    if author_image.exists():
+        st.image(str(author_image), width=190, caption="Washiul Istiak Hisham")
     st.markdown(
         """
         **Author:** Washiul Istiak Hisham
