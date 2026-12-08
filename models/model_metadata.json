@@ -1,0 +1,25 @@
+{
+    "project": "Maheshkhali Environmental Intelligence",
+    "model": "Random Forest Classifier",
+    "year": 2025,
+    "features": [
+        "B2",
+        "B3",
+        "B4",
+        "B8",
+        "NDVI",
+        "NDWI"
+    ],
+    "classes": {
+        "0": "Vegetation",
+        "1": "Water",
+        "2": "Built-up",
+        "3": "Agriculture",
+        "4": "Bare Land"
+    },
+    "accuracy": 0.6233333333333333,
+    "training_samples": 1199,
+    "testing_samples": 300,
+    "n_estimators": 300,
+    "random_state": 42
+}
