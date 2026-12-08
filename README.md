@@ -141,6 +141,25 @@ maheshkhali-environmental-intelligence/
     └── research_report.pdf
 ```
 
+
+
+## Dashboard
+
+A Streamlit dashboard is included in `app/` for exploring the preliminary multi-year area estimates and net-change results.
+
+Run locally:
+
+```bash
+pip install -r requirements.txt
+streamlit run app/app.py
+```
+
+Optional research figures can be placed in `app/assets/`. See [app/README.md](app/README.md) for the expected filenames and interpretation notes.
+
+## Repository Status
+
+The repository includes the project documentation and dashboard source. The original Colab notebook, final author-approved research report, and generated map/figure assets still need to be added by the author. Large GeoTIFFs, model binaries, and private Earth Engine credentials should not be committed.
+
 ## Scientific Limitations
 
 The findings should be interpreted with caution:
