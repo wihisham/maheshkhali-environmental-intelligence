@@ -2,8 +2,14 @@
 
 **Satellite-Based Machine Learning for Land Cover Classification and Environmental Change Detection in Maheshkhali Island, Bangladesh**
 
-**Author:** Washiul Istiak Hisham  
-**Affiliation:** Department of Electrical and Electronic Engineering (EEE), Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh.
+**Author**
+
+<p align="left">
+  <img src="app/assets/IMG-20261201-WA0199~4.jpg" alt="Portrait of Washiul Istiak Hisham" width="150" />
+</p>
+
+**Washiul Istiak Hisham**  
+Department of Electrical and Electronic Engineering (EEE), Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh.
 
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20App-brightgreen?logo=streamlit)](https://maheshkhali-environmental-intelligence-jqsnhgtpxfjnktj9xbt84y.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)](https://www.python.org/)
