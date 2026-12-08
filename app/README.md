@@ -1,32 +1,40 @@
-# Streamlit dashboard
+# Streamlit Dashboard
 
-The dashboard provides an interactive overview of the multi-year land-cover estimates and environmental change analysis.
+Interactive dashboard for exploring the preliminary land-cover estimates and model-based environmental change analysis.
 
 ## Run locally
 
-From the repository root, install the dependencies:
+From the repository root:
 
 ```bash
-pip install -r requirements.txt
-```
-
-Then launch the app:
-
-```bash
+python -m pip install -r requirements.txt
 streamlit run app/app.py
 ```
 
-## Optional figures
+## Dashboard sections
 
-Place the following PNG files in the `app/assets/` directory to display them on the Environmental Change page:
+- **Overview:** study summary, observation years, class count and reported test accuracy.
+- **Land Cover Analysis:** class-area comparisons for 2021, 2023 and 2025, with CSV download.
+- **Environmental Change:** estimated 2021–2025 net change, with CSV download.
+- **Maps:** displays optional WebP images from `app/assets/`.
+- **Methodology:** summary of the remote-sensing and machine-learning workflow.
+- **About:** author, affiliation and scientific limitations.
 
-- `Maheshkhali_Environmental_Change_Map_2021_2025.png`
-- `LandCover_Comparison_2021_2025.png`
-- `LandCover_Net_Change_2021_2025.png`
-- `LandCover_Transition_Heatmap_2021_2025.png`
+## Optional map assets
 
-The dashboard remains usable without these optional images. It currently includes the multi-year area and net-change values documented in the research workflow.
+Place the following files in `app/assets/` to display them in the Maps section:
+
+- `Maheshkhali_LandCover_Map_2025.webp`
+- `Maheshkhali_Environmental_Change_Map_2021_2025.webp`
+- `LandCover_Area_Comparison_2025.webp`
+- `LandCover_Composition_2025.webp`
+
+The app remains usable without these optional image files because its charts are generated from the area estimates embedded in `app/app.py`.
 
 ## Interpretation
 
-All values are preliminary model-based estimates. The model was trained using 2025 image features and simplified labels derived from ESA WorldCover 2021, then applied to 2021, 2023, and 2025 imagery. Temporal domain shift, reference-label mismatch, seasonal/tidal variation, and the lack of independent spatial validation limit interpretation. Do not present these estimates as independently validated historical ground truth.
+All values are preliminary model-based estimates. The model uses simplified ESA WorldCover 2021 reference labels, is trained on 2025 features and is applied to 2021, 2023 and 2025 imagery. Temporal domain shift, reference-label mismatch, seasonal/tidal variation and the lack of independent spatial validation limit interpretation. Do not present these estimates as independently validated historical ground truth.
+
+## Deployment
+
+The app can be deployed through Streamlit Community Cloud by selecting this repository, setting the app entry point to `app/app.py`, and using `requirements.txt` for dependencies. Deployment requires the repository owner's explicit setup in Streamlit Community Cloud.
