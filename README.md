@@ -111,13 +111,13 @@ app/
   requirements.txt       Dashboard dependencies
   assets/                Maps, figures and area data
 data/                    Data-source and handling notes
-docs/                    Research documentation
+docs/                    Research report and technical documentation
 models/                  Model artifact documentation
 notebooks/               Notebook workflow documentation
 outputs/                 Output organization and documentation
 ```
 
-The Colab notebook and additional research materials should be added to their respective folders when they are ready for public release. Large raster files and trained model binaries are not included in this repository.
+Research materials are available in the repository: the [clean submission notebook](notebooks/Maheshkhali_Environmental_Intelligence_Submission.ipynb), [original working notebook](notebooks/Maheshkhali%20Environmental%20Intelligence.ipynb), [technical documentation](docs/TECHNICAL_DOCUMENTATION.md), and [research documentation index](docs/README.md). Large raw source datasets and private credentials are not included.
 
 ## Scientific limitations and interpretation
 
