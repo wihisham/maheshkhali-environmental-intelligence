@@ -1,15 +1,25 @@
-# Research Notebook
+# Research Notebooks
 
-The main Colab notebook is available at [Maheshkhali Environmental Intelligence](./Maheshkhali%20Environmental%20Intelligence.ipynb).
+This directory contains two versions of the Google Colab workflow.
 
-It documents the workflow from Earth Engine setup and study-area delineation through Sentinel-2 processing, feature extraction, reference-label preparation, Random Forest evaluation, multi-year classification, area estimation and transition analysis.
+## Recommended submission version
+
+[Maheshkhali_Environmental_Intelligence_Submission.ipynb](Maheshkhali_Environmental_Intelligence_Submission.ipynb)
+
+A cleaned notebook with an introductory Markdown section, preserved code cells, cleared execution outputs and execution counts, and notes on prerequisites and scientific limitations. Use this version for review and reproducibility.
+
+## Original working notebook
+
+[Maheshkhali Environmental Intelligence.ipynb](Maheshkhali%20Environmental%20Intelligence.ipynb)
+
+The original working notebook, retained as a project record. It may contain execution history, intermediate outputs and Drive-specific paths.
 
 ## Reproduction
 
-1. Open the notebook in Google Colab.
-2. Authenticate with Google Earth Engine and configure a valid Cloud Project.
-3. Mount Google Drive if retaining the notebook's Drive-based data paths.
-4. Run cells in sequence and check each export task before continuing.
-5. Review the limitations in the main README and technical summary.
+1. Open the submission notebook in Google Colab.
+2. Authenticate with Google Earth Engine and select an authorized Cloud Project.
+3. Mount Google Drive if retaining the notebook's Drive-based paths.
+4. Run cells in sequence and verify each Earth Engine export task before continuing.
+5. Adapt local Drive paths and project settings to the execution environment.
 
-Do not publish Earth Engine tokens, service-account keys or private account files.
+Do not publish Earth Engine tokens, service-account keys or private account files. See [Technical Documentation](../docs/TECHNICAL_DOCUMENTATION.md) for the full workflow and limitations.
