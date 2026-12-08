@@ -1,11 +1,24 @@
 # Maheshkhali Environmental Intelligence
 
-Satellite-Based Machine Learning for Land Cover Classification and Environmental Change Detection in Maheshkhali Island, Bangladesh.
+**Satellite-Based Machine Learning for Land Cover Classification and Environmental Change Detection in Maheshkhali Island, Bangladesh**
 
 **Author:** Washiul Istiak Hisham  
 **Affiliation:** Department of Electrical and Electronic Engineering (EEE), Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh.
 
-## Overview
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20App-brightgreen?logo=streamlit)](https://maheshkhali-environmental-intelligence-jqsnhgtpxfjnktj9xbt84y.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B?logo=streamlit)](https://streamlit.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## Live dashboard
+
+Explore the interactive project dashboard:
+
+**[Open Maheshkhali Environmental Intelligence](https://maheshkhali-environmental-intelligence-jqsnhgtpxfjnktj9xbt84y.streamlit.app/)**
+
+The dashboard presents the preliminary land-cover estimates, model evaluation, methodology and generated visual outputs.
+
+## Project overview
 
 This project combines Sentinel-2 Surface Reflectance Harmonized imagery, Google Earth Engine, spectral indices and a Random Forest classifier to examine model-derived land-cover patterns in Maheshkhali Island for 2021, 2023 and 2025.
 
@@ -21,7 +34,7 @@ This project combines Sentinel-2 Surface Reflectance Harmonized imagery, Google 
 6. Random Forest classification with 300 estimators, balanced class weights and random state 42.
 7. Stratified random 80/20 train-test evaluation, multi-year classification, area estimation and transition analysis.
 
-Classes: Vegetation, Water, Built-up, Agriculture and Bare Land.
+**Land-cover classes:** Vegetation, Water, Built-up, Agriculture and Bare Land.
 
 ## Model performance
 
@@ -35,7 +48,9 @@ Overall test accuracy: **62.33%** on 300 test samples.
 | Agriculture | 0.51 | 0.52 | 0.51 |
 | Bare Land | 0.62 | 0.48 | 0.54 |
 
-## Preliminary area estimates (km²)
+## Preliminary area estimates
+
+Area estimates in km²:
 
 | Class | 2021 | 2023 | 2025 |
 |---|---:|---:|---:|
@@ -57,18 +72,48 @@ The common classified raster footprint is **313.389 km²**. This is the aligned 
 
 These are preliminary model-based estimates, not independently verified environmental changes.
 
-## Dashboard
+## Selected visual outputs
 
-Run locally:
+### Land-cover comparison
+![Land-cover comparison, 2021–2025](app/assets/LandCover_Comparison_2021_2025.png)
+
+### Estimated net change
+![Estimated net change, 2021–2025](app/assets/LandCover_Net_Change_2021_2025.png)
+
+### Land-cover transition analysis
+![Land-cover transition heatmap, 2021–2025](app/assets/LandCover_Transition_Heatmap_2021_2025.png)
+
+### Environmental change map
+![Environmental change map, 2021–2025](app/assets/Maheshkhali_Environmental_Change_Map_2021_2025.png)
+
+## Run the dashboard locally
+
+Python 3.11 or later is recommended.
 
 ```bash
+git clone https://github.com/wihisham/maheshkhali-environmental-intelligence.git
+cd maheshkhali-environmental-intelligence
 pip install -r requirements.txt
 streamlit run app/app.py
 ```
 
-The dashboard renders area and net-change charts from the estimates embedded in `app/app.py`.
+## Repository structure
 
-## Scientific limitations
+```text
+app/
+  app.py                 Streamlit dashboard
+  requirements.txt       Dashboard dependencies
+  assets/                Maps, figures and area data
+data/                    Data-source and handling notes
+docs/                    Research documentation
+models/                  Model artifact documentation
+notebooks/               Notebook workflow documentation
+outputs/                 Output organization and documentation
+```
+
+The Colab notebook and additional research materials should be added to their respective folders when they are ready for public release. Large raster files and trained model binaries are not included in this repository.
+
+## Scientific limitations and interpretation
 
 - Reference labels are from ESA WorldCover 2021, while the principal feature imagery includes 2025 observations.
 - A model trained on 2025 features was applied to 2021 and 2023 imagery, introducing potential temporal domain shift.
@@ -77,18 +122,7 @@ The dashboard renders area and net-change charts from the estimates embedded in 
 - Seasonal and tidal variability can affect spectral signatures.
 - Independent field-based validation has not been conducted.
 
-Treat the maps and area statistics as preliminary model-based estimates, not verified historical ground truth. Stronger conclusions require year-specific reference data, spatial cross-validation and independent accuracy assessment.
-
-## Repository structure
-
-```text
-app/          Streamlit dashboard and optional assets
-data/         Data-source and handling notes
-notebooks/    Colab workflow documentation
-models/       Model artifact documentation
-outputs/      Maps, figures and tabular results
-docs/         Research documentation
-```
+Accordingly, maps and area statistics should be interpreted as **preliminary model-based estimates**, not verified historical ground truth. Stronger conclusions require year-specific reference data, spatial cross-validation and independent accuracy assessment.
 
 ## References
 
